@@ -1,0 +1,154 @@
+#error {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+}
+
+.profile-user:not(:last-child) {
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+
+.card-images {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.card-images img {
+  scroll-snap-align: start;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  color: #333;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 1400px) {
+  .container,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl,
+  .container-xxl {
+    max-width: 1000px;
+  }
+}
+
+.navbar {
+  background: #fff !important;
+  border-bottom: 1px solid #ddd;
+  --bs-bg-opacity: 1;
+  background-color: rgba(
+    var(--bs-tertiary-bg-rgb),
+    var(--bs-bg-opacity)
+  ) !important;
+}
+
+.navbar div {
+  display: flex;
+  justify-content: space-around;
+}
+
+.profile-label {
+  cursor: default;
+}
+
+.profile-dropdown {
+  position: relative;
+}
+
+.profile-dropdown .card {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.profile-list {
+  display: none;
+  right: 1;
+  min-width: 180px;
+  position: absolute;
+  z-index: 9;
+  background-color: white;
+}
+
+.profile-dropdown:hover .profile-list {
+  display: block;
+}
+
+.menu-explore {
+  position: sticky;
+  top: 5rem;
+}
+
+.menu-explore-list,
+.request-follow-list {
+  padding-right: 1rem;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+*,
+::after,
+::before {
+  box-sizing: border-box;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    scroll-behavior: smooth;
+  }
+}
+body {
+  margin: 0;
+  font-family: var(--bs-body-font-family);
+  font-size: var(--bs-body-font-size);
+  font-weight: var(--bs-body-font-weight);
+  line-height: var(--bs-body-line-height);
+  color: var(--bs-body-color);
+  text-align: var(--bs-body-text-align);
+  background-color: var(--bs-body-bg);
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+hr {
+  margin: 1rem 0;
+  color: inherit;
+  border: 0;
+  border-top: var(--bs-border-width) solid;
+  opacity: 0.25;
+}
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--bs-heading-color);
+}
+
+.container {
+  margin: 50px;
+}
